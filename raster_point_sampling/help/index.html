@@ -1,0 +1,10 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Raster Point Sampling Tool</title>
+<h1>Raster Point Sampling Tool</h1><p>Select a projected output CRS and metres or international feet,
+then choose the sampling raster, polygon or raster boundary, sampling band and field name.
+Enter positive X and Y spacing, select a Shapefile and click Generate.</p>
+<p>The grid is anchored at the transformed boundary's lower-left corner. Polygon edges are included;
+hole interiors are excluded. Raster boundaries can use the full extent or a selected-band valid-data footprint.</p>
+<p>Output contains X, Y and the chosen sample field.
+Invalid samples are NULL by default. Native sampling reads every band but only the selected band is exported.</p>
+<p>Coordinates use output CRS units. Elevation values retain raster band units. DBF numeric precision is
+limited by Shapefile.See the repository user guide for detailed behavior.</p></html>

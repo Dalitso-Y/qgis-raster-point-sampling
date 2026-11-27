@@ -1,0 +1,16 @@
+[general]
+name=Raster Point Sampling Tool
+description=Generate a deterministic survey point grid within polygon or raster boundaries and sample a selected raster band.
+about=Projected metric or imperial grids, native raster sampling and three-field Shapefile export.
+version=1.0.0
+qgisMinimumVersion=4.2
+qgisMaximumVersion=4.99
+author=Dalitso Yambani
+email=dalitsoy@mirandgroup.com
+category=Raster
+icon=resources/icon.svg
+experimental=True
+deprecated=False
+hasProcessingProvider=False
+tags=raster,sampling,DEM,grid,survey,points
+license=MIT
